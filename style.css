@@ -12,8 +12,8 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: white;
-    color: #333;
+    background: #ffffff;
+    color: #333333;
     line-height: 1.6;
 }
 
@@ -27,7 +27,7 @@ a {
 ========================= */
 
 .navbar {
-    background-color: #f0f4ff;
+    background: #f0f4ff;
     padding: 15px 8%;
     display: flex;
     justify-content: space-between;
@@ -72,7 +72,7 @@ a {
 ========================= */
 
 #home {
-    background-color: #eaf1ff;
+    background: #eaf1ff;
     padding: 75px 20px;
     text-align: center;
 }
@@ -119,7 +119,7 @@ a {
 .btn,
 .project-btn {
     display: inline-block;
-    background-color: #3478f6;
+    background: #3478f6;
     color: white;
     padding: 12px 22px;
     border-radius: 7px;
@@ -131,13 +131,13 @@ a {
 
 .btn:hover,
 .project-btn:hover {
-    background-color: #2458b8;
+    background: #2458b8;
     border-color: #2458b8;
     transform: translateY(-3px);
 }
 
 .btn-outline {
-    background-color: transparent;
+    background: transparent;
     color: #3478f6;
 }
 
@@ -167,7 +167,7 @@ section h2 {
 ========================= */
 
 #about {
-    background-color: white;
+    background: white;
 }
 
 .about-content {
@@ -188,19 +188,20 @@ section h2 {
 ========================= */
 
 #skills {
-    background-color: #f0f4ff;
+    background: #f0f4ff;
 }
 
-.skills {
+#skills .skills {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 25px;
+    width: 100%;
     max-width: 1100px;
     margin: 0 auto;
 }
 
-.skill-card {
-    background-color: white;
+#skills .skill-card {
+    background: white;
     padding: 25px 15px;
     border-radius: 12px;
     border: 1px solid #e0e7f5;
@@ -209,18 +210,18 @@ section h2 {
     transition: 0.3s ease;
 }
 
-.skill-card:hover {
+#skills .skill-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 18px rgba(52, 120, 246, 0.15);
 }
 
-.skill-card h3 {
+#skills .skill-card h3 {
     color: #3478f6;
-    margin-bottom: 15px;
     font-size: 18px;
+    margin-bottom: 15px;
 }
 
-.skill-card p {
+#skills .skill-card p {
     color: #555;
     margin: 8px 0;
 }
@@ -231,24 +232,27 @@ section h2 {
 ========================= */
 
 #projects {
-    background-color: white;
+    background: white;
 }
 
-.projects-container {
-    display: flex;
-    flex-direction: row;
+/* Two projects side by side */
+
+#projects .projects-container {
+    display: flex !important;
+    flex-direction: row !important;
     justify-content: center;
     align-items: stretch;
-    gap: 25px;
-    max-width: 1100px;
+    gap: 30px;
     width: 100%;
+    max-width: 1100px;
     margin: 0 auto;
 }
 
-.project-card {
+#projects .project-card {
     flex: 1 1 0;
+    width: auto;
     min-width: 0;
-    background-color: #f8faff;
+    background: #f8faff;
     padding: 30px;
     border-radius: 12px;
     border: 1px solid #e0e7f5;
@@ -257,29 +261,29 @@ section h2 {
     transition: 0.3s ease;
 }
 
-.project-card:hover {
+#projects .project-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 10px 22px rgba(52, 120, 246, 0.15);
 }
 
-.project-card h3 {
+#projects .project-card h3 {
     color: #2458b8;
     font-size: 23px;
     margin-bottom: 5px;
 }
 
-.project-card h4 {
+#projects .project-card h4 {
     color: #3478f6;
     margin-bottom: 15px;
 }
 
-.project-card p {
+#projects .project-card p {
     color: #555;
     margin-bottom: 15px;
 }
 
-.technology {
-    color: #3478f6 !important;
+#projects .technology {
+    color: #3478f6;
     font-weight: bold;
     font-size: 14px;
 }
@@ -290,7 +294,7 @@ section h2 {
 ========================= */
 
 #contact {
-    background-color: #f0f4ff;
+    background: #f0f4ff;
 }
 
 #contact p {
@@ -326,7 +330,7 @@ section h2 {
 ========================= */
 
 footer {
-    background-color: #263247;
+    background: #263247;
     color: white;
     text-align: center;
     padding: 20px;
@@ -339,7 +343,7 @@ footer {
 
 @media (max-width: 900px) {
 
-    .skills {
+    #skills .skills {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -391,15 +395,15 @@ footer {
 
 @media (max-width: 500px) {
 
-    .skills {
+    #skills .skills {
         grid-template-columns: 1fr;
     }
 
-    .projects-container {
-        flex-direction: column;
+    #projects .projects-container {
+        flex-direction: column !important;
     }
 
-    .project-card {
+    #projects .project-card {
         width: 100%;
     }
 
