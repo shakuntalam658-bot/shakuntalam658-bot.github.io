@@ -1,5 +1,7 @@
 
-/* General Settings */
+/* =========================
+   GENERAL SETTINGS
+========================= */
 
 * {
     margin: 0;
@@ -10,8 +12,8 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #ffffff;
-    color: #333333;
+    background-color: white;
+    color: #333;
     line-height: 1.6;
 }
 
@@ -20,7 +22,9 @@ a {
 }
 
 
-/* Navigation */
+/* =========================
+   NAVIGATION
+========================= */
 
 .navbar {
     background-color: #f0f4ff;
@@ -46,7 +50,7 @@ a {
 
 .nav-links a {
     text-decoration: none;
-    color: #333333;
+    color: #333;
     font-weight: bold;
 }
 
@@ -63,7 +67,9 @@ a {
 }
 
 
-/* Home Section */
+/* =========================
+   HOME SECTION
+========================= */
 
 #home {
     background-color: #eaf1ff;
@@ -98,15 +104,17 @@ a {
     margin-bottom: 20px;
 }
 
-
-/* Buttons */
-
 .home-buttons {
     display: flex;
     justify-content: center;
     gap: 15px;
     flex-wrap: wrap;
 }
+
+
+/* =========================
+   BUTTONS
+========================= */
 
 .btn,
 .project-btn {
@@ -138,7 +146,9 @@ a {
 }
 
 
-/* Common Sections */
+/* =========================
+   COMMON SECTIONS
+========================= */
 
 section {
     padding: 65px 8%;
@@ -152,7 +162,9 @@ section h2 {
 }
 
 
-/* About Section */
+/* =========================
+   ABOUT SECTION
+========================= */
 
 #about {
     background-color: white;
@@ -165,13 +177,15 @@ section h2 {
 }
 
 .about-content p {
-    color: #555555;
+    color: #555;
     font-size: 17px;
     margin-bottom: 15px;
 }
 
 
-/* Skills Section */
+/* =========================
+   SKILLS SECTION
+========================= */
 
 #skills {
     background-color: #f0f4ff;
@@ -179,38 +193,42 @@ section h2 {
 
 .skills {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 25px;
-    max-width: 900px;
-    margin: auto;
+    max-width: 1100px;
+    margin: 0 auto;
 }
 
 .skill-card {
     background-color: white;
-    padding: 25px;
+    padding: 25px 15px;
     border-radius: 12px;
     border: 1px solid #e0e7f5;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    text-align: center;
     transition: 0.3s ease;
 }
 
 .skill-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 8px 20px rgba(52, 120, 246, 0.15);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(52, 120, 246, 0.15);
 }
 
 .skill-card h3 {
     color: #3478f6;
     margin-bottom: 15px;
+    font-size: 18px;
 }
 
 .skill-card p {
-    color: #555555;
-    margin: 7px 0;
+    color: #555;
+    margin: 8px 0;
 }
 
 
-/* Projects Section */
+/* =========================
+   PROJECTS SECTION
+========================= */
 
 #projects {
     background-color: white;
@@ -222,8 +240,9 @@ section h2 {
     justify-content: center;
     align-items: stretch;
     gap: 25px;
-    max-width: 1000px;
-    margin: auto;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
 }
 
 .project-card {
@@ -255,7 +274,7 @@ section h2 {
 }
 
 .project-card p {
-    color: #555555;
+    color: #555;
     margin-bottom: 15px;
 }
 
@@ -266,7 +285,9 @@ section h2 {
 }
 
 
-/* Contact Section */
+/* =========================
+   CONTACT SECTION
+========================= */
 
 #contact {
     background-color: #f0f4ff;
@@ -300,7 +321,9 @@ section h2 {
 }
 
 
-/* Footer */
+/* =========================
+   FOOTER
+========================= */
 
 footer {
     background-color: #263247;
@@ -310,7 +333,22 @@ footer {
 }
 
 
-/* Mobile Responsive Design */
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
 
 @media (max-width: 700px) {
 
@@ -344,6 +382,15 @@ footer {
         padding: 50px 20px;
     }
 
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
     .skills {
         grid-template-columns: 1fr;
     }
@@ -364,10 +411,6 @@ footer {
     .btn {
         width: 100%;
         max-width: 260px;
-    }
-
-    .about-content {
-        text-align: left;
     }
 
 }
