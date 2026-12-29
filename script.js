@@ -1,31 +1,42 @@
 
-// Mobile Menu
+// Mobile Navigation Menu
 
-let menu = document.getElementById("menuToggle");
+const menu = document.getElementById("menuToggle");
+const links = document.getElementById("navLinks");
 
-let links = document.getElementById("navLinks");
-
-menu.onclick = function() {
+menu.addEventListener("click", function () {
 
     links.classList.toggle("active");
 
-};
+    const isOpen = links.classList.contains("active");
 
-// Close menu after clicking a link
+    menu.setAttribute("aria-expanded", isOpen);
 
-let items = document.querySelectorAll("#navLinks a");
-
-items.forEach(function(item) {
-
-    item.onclick = function() {
-
-        links.classList.remove("active");
-
-    };
+    menu.innerHTML = isOpen ? "✕" : "☰";
 
 });
 
-// Current Year
 
-document.getElementById("year").innerHTML =
+// Close menu after clicking a navigation link
+
+const navItems = document.querySelectorAll("#navLinks a");
+
+navItems.forEach(function (item) {
+
+    item.addEventListener("click", function () {
+
+        links.classList.remove("active");
+
+        menu.setAttribute("aria-expanded", "false");
+
+        menu.innerHTML = "☰";
+
+    });
+
+});
+
+
+// Automatically Update Copyright Year
+
+document.getElementById("year").textContent =
     new Date().getFullYear();
